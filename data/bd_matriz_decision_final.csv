@@ -1,0 +1,11 @@
+pasivo_id,Nombre del caso,Región,tipo_pasivo,score_riesgo_tecnico,Score_Ambiental_Salud,Score_Prioridad_Global,Categoria_Intervencion
+PAM_001,Relave San Marcos,Áncash,Relave Abandonado,77.5,70.5,87.0873786407767,🔥 Intervención inmediata
+PAM_010,Pasivo Lircay Alto,Huancavelica,Relave Comunidad,75.5,70.1,84.14563106796115,🔥 Intervención inmediata
+PAM_008,Pasivo Ananea Sur,Puno,Botadero Inestable,65.0,68.2,69.20145631067962,🔥 Intervención inmediata
+PAM_006,Botadero Torata Viejo,Moquegua,Pasivo Semiárido,45.0,74.5,65.53398058252426,⚠️ Alto impacto - requiere estudio técnico
+PAM_003,Relave Morococha,Junín,Relave Polimetálico,60.0,64.3,54.597087378640765,🛠️ Intervención preventiva
+PAM_009,Relave Huamachuco,La Libertad,Pasivo Antiguo,51.0,67.3,53.35922330097087,⚠️ Alto impacto - requiere estudio técnico
+PAM_005,Relave Tinyahuarco,Pasco,Relave Crítico,80.5,54.5,50.0,🛠️ Intervención preventiva
+PAM_004,Pasivo Encañada Norte,Cajamarca,Botadero Controlado,31.0,71.4,44.19174757281555,⚠️ Alto impacto - requiere estudio técnico
+PAM_002,Botadero Chivay Alto,Arequipa,Botadero Remediado,44.0,64.1,38.56310679611649,👀 Monitoreo y control
+PAM_007,Relave Coporaque,Cusco,Relave Cobertura,29.0,67.7,33.00000000000001,⚠️ Alto impacto - requiere estudio técnico
